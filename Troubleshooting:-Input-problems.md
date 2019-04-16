@@ -30,7 +30,7 @@ Input modifier apps such as these are not compatible with OpenEmu, cause interfe
 * Joystick Mapper
 * Karabiner (KeyRemap4MacBook) and Karabiner-Elements
 * SteelSeries Engine
-* USB Overdrive  (disable the "Any Gaming, Any Application" option.)
+* USB Overdrive  (disable the "Any Gaming, Any Application" option - you may need to [fully uninstall](http://www.usboverdrive.com/USBOverdrive/Support.html).)
 * WJoy (unload kexts for WJoy via Terminal.app with the following command: `sudo kextunload -b com.alxn1.driver.wjoy`)
 
 ### Remote Desktop apps
