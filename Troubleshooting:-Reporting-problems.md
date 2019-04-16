@@ -2,6 +2,7 @@
 
 * Only the [latest version](https://github.com/OpenEmu/OpenEmu/releases/latest) of OpenEmu is supported.
 * OpenEmu running on non-Apple hardware aka "Hackintosh" is strictly unsupported.
+* OpenEmu running on a "patched" macOS version for obsolete Mac hardware is unsupported.
 * Usage of [experimental and WIP](https://github.com/OpenEmu/OpenEmu/wiki/Console---Core-Plugin-Status-&-Wishlist) core ports are strictly unsupported and have no ETA.
 * Read the [User guide](https://github.com/OpenEmu/OpenEmu/wiki/User-guide) first &mdash;
  it may address your question or problem.
