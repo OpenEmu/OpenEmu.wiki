@@ -28,6 +28,8 @@ Aug 2016 - [Emulators: OpenEmu. - Outpost](http://darylbaxter.com/2016/08/29/emu
 
 Feb 2017 - [Best Mac emulators | How to play old games & run classic software on macOS - Macworld UK](http://www.macworld.co.uk/how-to/mac-software/emulation-on-mac-our-guide-macos-emulators-for-retro-gaming-3654729/)
 
+Apr 2019 - [Easy way to play retro video games on your Mac - Boing Boing](https://boingboing.net/2019/04/01/easy-way-to-play-retro-video-g.html)
+
 ## 1.0 Launch - December 2013
 
 [Hands-on with OpenEmu 1.0, a gorgeous classic console emulator for OS X | Ars Technica](https://arstechnica.com/gaming/2013/12/hands-on-with-openemu-1-0-a-gorgeous-classic-console-emulator-for-os-x/)
