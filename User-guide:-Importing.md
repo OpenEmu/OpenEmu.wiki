@@ -2,6 +2,8 @@
 
 You drag any of the following types into the window and they will automatically import, with the exception of .bin files for *some* systems which cannot always be identified (.bin is ambiguous). In that case you use the Import Issue Resolver (bottom left corner of the Library window) to manually select the correct system.
 
+For importing CD-based games, closely follow the [CD and M3U guide](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-CD-based-games) as they require extra effort.
+
 Single ROM files per zip may be imported -- but not for CD/Disc-based systems. Multiple files per zip cannot be imported.
 
 ### Expected File Extensions/Types
