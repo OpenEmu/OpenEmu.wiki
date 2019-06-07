@@ -6,6 +6,7 @@
 * [[User guide: CD based games]]
 * [[User guide: Default Cores]]
 * [[User guide: Display Mode]]
+* [[User guide: Importing]]
 * [[User guide: Preferences]]
 * [[User guide: Save states]]
 * [[User guide: Split rar files]]
