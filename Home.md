@@ -60,7 +60,6 @@ System | Cores
 * Gravis GamePad Pro
 * Sega Saturn USB
 * PS3 Neo Geo Pad USB
-* Retrode (SNES)
 * N64 Adaptoid
 
 ### Controllers Requiring Extra Effort
