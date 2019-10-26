@@ -65,6 +65,7 @@ System | Cores
 ### Controllers Requiring Extra Effort
 * Xbox One *(driver required)*
 * 8Bitdo devices (get the [latest firmware](http://support.8bitdo.com/) and use Mode 1/Joystick Mode by holding the START button to power on)
+* Steam Controller
 
 \* If your Logitech controller has a switch on the back, it must be set to DirectInput (D).
 
