@@ -1,3 +1,7 @@
+#### 2.2 — Dec 27, 2019
+
+[Release notes](https://openemu.org/rnotes/2.2.html)
+
 #### 2.1.1 — Nov 2, 2019
 
 [Release notes](https://openemu.org/rnotes/2.1.1.html)
