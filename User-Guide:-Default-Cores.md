@@ -6,6 +6,6 @@ Make sure the core you want to use is installed. Launch OpenEmu, go to Preferenc
 System | Cores
 :---: | ---
 **Nintendo (NES) / Famicom** | [FCEUX](https://github.com/TASVideos/fceux), [Nestopia](https://github.com/0ldsk00l/nestopia)*
-**Super Nintendo (SNES)** | [Higan](http://byuu.org/), [Snes9x](https://github.com/snes9xgit/snes9x)*
+**Super Nintendo (SNES)** | [BSNES](https://byuu.org/bsnes), [Higan](https://byuu.org), [Snes9x](https://github.com/snes9xgit/snes9x)*
 
 \* Default core
