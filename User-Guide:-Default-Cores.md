@@ -5,7 +5,7 @@ Make sure the core you want to use is installed. Launch OpenEmu, go to Preferenc
 ### Supported Systems with Multiple Cores
 System | Cores
 :---: | ---
-**Nintendo (NES) / Famicom** | [FCEUX](http://sourceforge.net/projects/fceultra/), [Nestopia](http://nestopia.sourceforge.net/)*
+**Nintendo (NES) / Famicom** | [FCEUX](https://github.com/TASVideos/fceux), [Nestopia](https://github.com/0ldsk00l/nestopia)*
 **Super Nintendo (SNES)** | [Higan](http://byuu.org/), [Snes9x](https://github.com/snes9xgit/snes9x)*
 
 \* Default core
