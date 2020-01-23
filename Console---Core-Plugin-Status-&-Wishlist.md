@@ -16,7 +16,7 @@
 * Nintendo (NES) / Famicom ([FCEUX](https://github.com/TASVideos/fceux), [Nestopia](https://github.com/0ldsk00l/nestopia))
 * Nintendo DS ([DeSmuME](http://desmume.org))
 * Nintendo 64 ([Mupen64Plus](https://github.com/mupen64plus))
-* Odyssey²/Videopac+ ([O2EM](http://sourceforge.net/projects/o2em/))
+* Odyssey²/Videopac+ ([O2EM](https://sourceforge.net/projects/o2em/))
 * PC-FX ([Mednafen](https://mednafen.github.io))
 * SG-1000 ([Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX))
 * Sega 32X ([picodrive](https://github.com/notaz/picodrive))
