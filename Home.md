@@ -52,9 +52,11 @@ System | Cores
 * Nintendo Switch Pro Controller
 * [[Nintendo Wiimote|User-guide:-Wiimote-and-Wii-U-Pro-pairing]]
 * [[Nintendo Wii U Pro|User-guide:-Wiimote-and-Wii-U-Pro-pairing]]
+* Xbox One S Wireless Controller
 * Xbox 360 *(driver required)*
 * SteelSeries Nimbus
 * SteelSeries Stratus XL
+* Retro-Bit Official Sega Genesis/Sega Saturn Bluetooth Controller 8-Button Arcade Pad
 * Horipad Ultimate
 * Logitech series (Dual Action, Rumblepad 2, Gamepad F310/F510/F710)\*
 * Gravis GamePad Pro
