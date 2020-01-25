@@ -56,8 +56,8 @@ System | Cores
 * Xbox 360 *(driver required)*
 * SteelSeries Nimbus
 * SteelSeries Stratus XL
-* Retro-Bit Official Sega Genesis/Sega Saturn Bluetooth Controller 8-Button Arcade Pad
 * Horipad Ultimate
+* Retro-Bit Official Sega Genesis/Sega Saturn Bluetooth Controller 8-Button Arcade Pad
 * Logitech series (Dual Action, Rumblepad 2, Gamepad F310/F510/F710)\*
 * Gravis GamePad Pro
 * Sega Saturn USB
