@@ -1,10 +1,21 @@
-### Input (keyboard/gamepad) not working?
+## Input (keyboard/gamepad) not working?
 
 **Note: OpenEmu running on non-Apple hardware aka "Hackintosh" is strictly unsupported.**
 
 There are circumstances in which open applications, installed software or certain hardware usage can cause interference<sup>[*](#interference)</sup> with gamepad and keyboard input in OpenEmu. Please see each section below for details of possible problems and solutions.
 
 <a name="interference">*</a> This is because OpenEmu handles input differently than most applications, due to our special nature of responding to both keyboard and HID events while a game is running. Keyboard events, especially, are handled at a lower level - not through Cocoa but through IOKit - so often times other applications running can cause interference, possibly if they have opened an IOHIDDevice with exclusive access (`kIOHIDOptionsTypeSeizeDevice`).
+
+### Auto-calibration of analog sticks
+
+Since version 2.2, OpenEmu performs **auto-calibration** of the analog inputs of most gamepads.
+In a nutshell, OpenEmu uses the inputs you give to the gamepad while you play to decide how to calibrate it.
+
+However, in some situations, this feature may cause issues.
+For example, in an action game, the first time you try to perform a very small movement, it might register as a normal full-speed motion.
+Another common issue is that the Controls preference panel is overly sensitive or locks up after trying to map an analog stick.
+
+In case you experience these issues, **rotate by 360° the analog sticks of the affected controller before you start using it**, to inform the auto-calibration system of the full extent of values reported by the sticks.
 
 ### Applications
 
