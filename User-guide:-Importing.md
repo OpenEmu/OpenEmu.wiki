@@ -3,15 +3,15 @@
 
 Import Failure Help
 
-* Already in library
-* Already in library, but manually deleted or unreachable
-* No valid system detected
-* Must not be compressed
-* Contains no data
-* Missing referenced file
-* Not plain text
-* No permission to open
-* Invalid cue sheet format
+* [Already in library](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#already-in-library)
+* [Already in library, but manually deleted or unreachable](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#already-in-library-but-manually-deleted-or-unreachable)
+* [No valid system detected](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#no-valid-system-detected)
+* [Must not be compressed](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#must-not-be-compressed)
+* [Contains no data](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#contains-no-data)
+* [Missing referenced file](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#missing-referenced-file)
+* [Not plain text](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#not-plain-text)
+* [No permission to open](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#no-permission-to-open)
+* [Invalid cue sheet format](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#invalid-cue-sheet-format)
 
 ### Importing
 
