@@ -1,3 +1,7 @@
+#### 2.3 — Dec 22, 2020
+
+[Release notes](https://openemu.org/rnotes/2.3.html)
+
 #### 2.2.1 — Jan 25, 2020
 
 [Release notes](https://openemu.org/rnotes/2.2.1.html)
