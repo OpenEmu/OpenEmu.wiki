@@ -14,16 +14,16 @@
 
 7. Open your game and click "No" if prompted to "Continue where you left off"
 
-### SNES: Transfer save file from SNES9x to Higan
-1. First open the game with the Higan core plugin so that all necessary folders are created. While running the game, click the cog wheel icon on the HUD bar, choose Core > Higan.
+### SNES: Transfer save file from SNES9x to BSNES
+1. First open the game with the BSNES core plugin so that all necessary folders are created. While running the game, click the cog wheel icon on the HUD bar, choose Core > BSNES.
 
 2. Navigate to the folder `~/Library/Application Support/OpenEmu/SNES9x/Battery Saves` (~ meaning your Home folder where ~ is your username. See the [guide here](http://osxdaily.com/2016/12/12/show-user-library-folder-macos-sierra/) if you don't know this).
 
-3. Copy the \<ROM name>.sav save file to the folder `~/Library/Application Support/OpenEmu/Higan/Super Famicom/<ROM filename>`
+3. Copy the \<ROM name>.sav save file to the folder `~/Library/Application Support/OpenEmu/BSNES/Battery Saves`
 
-4. Right click on the copied \<ROM name>.sav in the `.../Higan/Super Famicom/<ROM filename>` folder and select Get Info. From the "Name & Extension" section, rename the file to **save.ram**
+4. Right click on the copied \<ROM name>.sav in the `.../BSNES/Battery Saves` folder and select Get Info. From the "Name & Extension" section, rename the file extension from `.sav` to `.srm`, resulting in \<ROM name>.**srm**
 
-5. Launch OpenEmu, go to the Library sidebar, right click on "Super Nintendo" > Default Core, and select Higan
+5. Launch OpenEmu, go to the Library sidebar, right click on "Super Nintendo" > Default Core, and select BSNES
 
 6. Go to OpenEmu > Preferences > Library, click "Reset warnings"
 
