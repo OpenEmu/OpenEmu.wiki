@@ -1,3 +1,9 @@
+1. [VisualBoyAdvance (deprecated and removed) to mGBA](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#gba-transfer-save-file-from-visualboyadvance-to-mgba)
+
+2. [SNES9x to BSNES](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#snes-transfer-save-file-from-snes9x-to-bsnes)
+
+3. [PSP Memory Stick to OpenEmu](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#psp-transfer-save-file-from-the-psp-memory-stick-to-openemu)
+
 ### GBA: Transfer save file from VisualBoyAdvance to mGBA
 
 1. First open the game with the mGBA core plugin so that all necessary folders are created. ~While running the game, click the cog wheel icon on the HUD bar, choose Core > mGBA.~
