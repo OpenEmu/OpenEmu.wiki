@@ -1,6 +1,6 @@
-1. [VisualBoyAdvance (deprecated and removed) to mGBA](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#gba-transfer-save-file-from-visualboyadvance-to-mgba)
+1. [GBA: VisualBoyAdvance (deprecated and removed) to mGBA](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#gba-transfer-save-file-from-visualboyadvance-to-mgba)
 
-2. [SNES9x to BSNES](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#snes-transfer-save-file-from-snes9x-to-bsnes)
+2. [SNES: SNES9x to BSNES](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#snes-transfer-save-file-from-snes9x-to-bsnes)
 
 3. [PSP Memory Stick to OpenEmu](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#psp-transfer-save-file-from-the-psp-memory-stick-to-openemu)
 
