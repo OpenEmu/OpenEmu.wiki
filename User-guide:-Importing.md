@@ -64,7 +64,7 @@ The file already exists in the game library — duplicates cannot be imported.
 The game already exists in the database but was previously manually deleted from the game library folder. DO NOT manually delete games from your Game Library folder. OpenEmu manages your library and games MUST be deleted through the app.
 
 ### "No valid system detected"
-The file is not valid for any [supported system](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#expected-file-extensionstypes).
+The file is not valid for any [supported system](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#expected-file-extensionstypes), or the appropriate system has been hidden.
 
 ### "Must not be compressed"
 Compressed archives must not contain multiple files or optical disc media.
