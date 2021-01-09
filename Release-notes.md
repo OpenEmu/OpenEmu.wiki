@@ -1,3 +1,7 @@
+#### 2.3.3 — Jan 8, 2021
+
+[Release notes](https://openemu.org/rnotes/2.3.3.html)
+
 #### 2.3.2 — Jan 8, 2021
 
 [Release notes](https://openemu.org/rnotes/2.3.2.html)
