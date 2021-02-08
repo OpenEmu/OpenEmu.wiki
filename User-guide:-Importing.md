@@ -67,7 +67,7 @@ The game already exists in the database but was previously manually deleted from
 The file is not valid for any [supported system](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-Importing#expected-file-extensionstypes), or the appropriate system has been hidden.
 
 ### "Must not be compressed"
-Compressed archives must not contain multiple files or optical disc media.
+Compressed archives must not contain multiple files or optical disc media. Extract using [The Unarchiver](https://apps.apple.com/us/app/the-unarchiver/id425424353?mt=12) and import the resulting file.
 
 ### "Contains no data"
 The file is empty — zero bytes; likely the result of a corrupted download.
