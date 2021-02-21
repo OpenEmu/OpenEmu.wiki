@@ -1,3 +1,5 @@
+**Note: "Save Files" in this guide refers to in-game battery/SRAM saves or memory card saves and NOT *Save States*.**
+
 1. [GBA: VisualBoyAdvance (deprecated and removed) to mGBA](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#gba-transfer-save-file-from-visualboyadvance-to-mgba)
 
 2. [SNES: SNES9x to BSNES](https://github.com/OpenEmu/OpenEmu/wiki/User-Guide:-Transfer-Save-Files#snes-transfer-save-file-from-snes9x-to-bsnes)
