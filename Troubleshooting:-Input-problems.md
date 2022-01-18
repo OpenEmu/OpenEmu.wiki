@@ -107,3 +107,9 @@ Remote Desktop apps such as these are not compatible with OpenEmu and will not b
 * Splashtop
 * Synergy
 * TeamViewer
+
+#### Hardware
+
+The following hardware will NOT work with OpenEmu.
+
+* Any non-HID compliant device (e.g. console-only Official Nintendo GameCube Controller Adapter for Wii U (WUP-028))
