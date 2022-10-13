@@ -18,6 +18,8 @@ In the dialogue that opens, you can enter a name for the cheat (to identify it i
 
 ![Add Cheat dialogue](http://i.imgur.com/6nQUt58.png)
 
+### Supported cheats
+
 The following table shows a list of supported code types:
 
 Console | Cheat type | Example code
