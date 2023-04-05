@@ -1,4 +1,5 @@
-**Note: Generics, clones, knockoffs and third party devices are strictly unsupported.**
+**Note: Generics, clones, knockoffs and third party devices are strictly unsupported.**<br>
+**As of macOS Monterey, pairing of these controllers is no longer possible due to a bug in macOS.**
 
 When pairing for the **very first time**, you need to:
 * Use the latest version of OpenEmu (2.0) or greater.
