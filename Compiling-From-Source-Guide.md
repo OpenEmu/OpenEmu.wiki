@@ -1,66 +1,65 @@
-Using the guide below, we will try and walk you through the steps required to download and compile the OpenEmu application from source. You will need a Mac running the latest stable version of [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12).
+**Note: Pre-release software is less tested and therefore may contain bugs that cause crashes and/or data loss. Please make sure to back up your OpenEmu library and save your game progress regularly.**
 
-If you have used earlier OpenEmu versions, please see [Cleaning Up Previous Versions](https://github.com/OpenEmu/OpenEmu/wiki/Compiling-From-Source-Guide#cleaning-up-previous-versions) at the bottom **before** compiling OpenEmu.
+Using the guide below, we will try and walk you through the steps required to download and compile the OpenEmu application from source. You will need a Mac running the latest stable version of [Xcode](https://apps.apple.com/app/xcode/id497799835).
+
+If you have used earlier OpenEmu versions (pre-2.0), please see [Cleaning Up Previous Versions](https://github.com/OpenEmu/OpenEmu/wiki/Compiling-From-Source-Guide#cleaning-up-previous-versions) at the bottom **before** compiling OpenEmu.
 
 ## Command Line Install Guide (Advanced users)
 Not afraid of the command line? Follow this guide if you already have Xcode or Command Line Tools and want to clone and compile via terminal. Otherwise, please follow the [Visual Install Guide](https://github.com/OpenEmu/OpenEmu/wiki/Compiling-From-Source-Guide#visual-install-guide-easy-mode).
 
-Alternatively, you can easily install the necessary Command Line Tools by following [this guide](http://www.computersnyou.com/2025/). Xcode is still necessary for successful compilation.
+Alternatively, you can easily install the necessary Command Line Tools by following [this guide](https://www.computersnyou.com/2025/). Xcode is still necessary for successful compilation.
 
 ### SSH Keys
-Please follow [this guide](https://help.github.com/articles/generating-ssh-keys) to setup secure authentication with GitHub's servers otherwise you may receive an error similar to this one:
+Please follow [this guide](https://docs.github.com/authentication/connecting-to-github-with-ssh) to set up secure authentication with GitHub’s servers, otherwise you may receive an error similar to this one:
 ```
 Cloning into 'BSNES'...
-Permission denied (publickey).
+git@github.com: Permission denied (publickey).
 fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights and the repository exists.
-Clone of 'git@github.com:OpenEmu/BSNES-Core.git' into submodule path 'BSNES' failed
+fatal: clone of 'git@github.com:OpenEmu/BSNES-Core.git' into submodule path 'BSNES' failed
 ```
 
-Alternatively you can force git to use HTTPS when talking to GitHub by typing the following command into your command line.
+Alternatively, you can force git to use HTTPS when talking to GitHub by typing the following command into your command line:
 ```
 git config --global url."https://github.com".insteadOf git://github.com
 ```
-For more information on what this does see the [Git documentation](https://git-scm.com/docs/git-config#git-config-urlltbasegtinsteadOf).
+For more information on what this does, see the [git documentation](https://git-scm.com/docs/git-config#Documentation/git-config.txt-urlltbasegtinsteadOf).
 
 ### Cloning & Compiling
 ```
 git clone --recursive https://github.com/OpenEmu/OpenEmu.git
 cd OpenEmu
+git submodule update --init --recursive
 xcodebuild -workspace OpenEmu.xcworkspace -scheme "OpenEmu" -configuration Release
 ```
-The compiled OpenEmu.app binary is located in the default DerivedData path, `~/Library/Developer/Xcode/DerivedData` within a generated `OpenEmu-...` folder and then inside `Build/Products/Release`
+The compiled OpenEmu.app binary is located in the default DerivedData path, `~/Library/Developer/Xcode/DerivedData`, within a generated `OpenEmu-...` folder and then inside `Build/Products/Release`.
 
-To compile OpenEmu and the core plugins, change `-scheme "OpenEmu"` to<br>`-scheme "OpenEmu + Cores"`
+To compile OpenEmu and the core plugins, change `-scheme "OpenEmu"` to `-scheme "OpenEmu + Cores"`.
 
 ## Visual Install Guide (Easy mode)
 ### Step 1
 
-Download and install the latest version of [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) from the Mac App Store.
+Download and install the latest version of [Xcode](https://apps.apple.com/app/xcode/id497799835) from the Mac App Store.
 
-<img src="https://i.imgur.com/N5oyW28.png" alt="Xcode on The Mac App Store" width="1352">
+<img src="https://i.imgur.com/N5oyW28.png" alt="Xcode on the Mac App Store" width="1352">
 
 ### Step 2
 
 **Warning: Do not download the ZIP! It will not work!**
 
-With Xcode downloaded and installed on your computer, we now need to clone the source code for OpenEmu. 
-Install [GitHub Desktop](https://desktop.github.com/) for Mac, then navigate to the [OpenEmu repo](https://github.com/OpenEmu/OpenEmu) and click Clone > Open in Desktop.
+With Xcode downloaded and installed on your Mac, we now need to clone the source code for OpenEmu. 
+Install [GitHub Desktop](https://desktop.github.com/) for Mac, then navigate to the [OpenEmu repository](https://github.com/OpenEmu/OpenEmu) and click 'Code' > 'Open with GitHub Desktop'.
 
 <img src="http://i.imgur.com/ubNbwe0.png" alt="Clone Panel" width="357">
 
-![Clone in Github for Mac](https://i.imgur.com/gXVVjd9.png)
+In GitHub Desktop, click 'Clone'.
 
-**Note for advanced users:**
-If you cloned OpenEmu from the command line you also need to initialize the submodules with: 
-````
-git submodule update --init --recursive
-````
+![Clone in GitHub Desktop](https://i.imgur.com/gXVVjd9.png)
 
 ### Step 3
 
-Once Github for Mac has finished cloning, browse to the 'OpenEmu' folder it cloned to.
+Once GitHub Desktop has finished cloning, browse to the 'OpenEmu' folder it cloned to.
 
 <img src="http://i.imgur.com/ih36Zv4.png" alt="Browse to the OpenEmu Folder" width="882">
 
@@ -72,13 +71,13 @@ Open the 'OpenEmu' folder and browse through the files until you find the Xcode 
 
 ### Step 5
 
-With Xcode open, you will see a lot of files and 'cores' that make up the OpenEmu application in the left sidebar. At the top of the application, you will see a lot of buttons. You need to click on the long bar to the right of the 'Stop' button and select the correct 'Scheme'.
+With Xcode open, you will see a lot of files and 'cores' that make up the OpenEmu application in the left sidebar. At the top of the application, you need to click on the long bar to the right of the branch selector and select the correct 'scheme'.
 
 <img src="http://i.imgur.com/u5ZJg4q.png" alt="The Scheme Bar" width="272">
 
-Click on the left-most portion of this bar, and be sure to scroll through the popover and select 'OpenEmu' > 'My Mac'...
+Click on the left-most portion of this bar, and be sure to scroll through the popovers and select 'OpenEmu' and 'My Mac'.
 
-<img src="http://i.imgur.com/D72UpRS.png" alt="Selecting The Correct Scheme" width="364">
+<img src="http://i.imgur.com/D72UpRS.png" alt="Selecting the Correct Scheme" width="364">
 
 ### Step 6
 
@@ -88,17 +87,13 @@ With the correct scheme selected in Step 5, you are now ready to compile the app
 
 ### Step 7
 
-OpenEmu and all of its cores will now begin compiling. This process should take around 5 minutes to complete.
+OpenEmu will now begin compiling. This process might take a while to complete.
 
 <img src="http://i.imgur.com/kBXHLvD.png" alt="OpenEmu Compiling - Status" width="417">
 
 ### Step 8
 
-Once Xcode has compiled OpenEmu, simply search for OpenEmu.app in using [Spotlight](https://support.apple.com/en-us/HT204014).
-
-<img src="http://i.imgur.com/zTsmaWE.png" alt="OpenEmu.app Spotlight Search" width="792">
-
-This should show you the application inside the 'Release' folder.
+Once Xcode has compiled OpenEmu, simply click on 'Product' > 'Show Build Folder in Finder' in the menu bar, then navigate to 'Products' > 'Release' in Finder and look for 'OpenEmu'.
 
 <img src="http://i.imgur.com/X94eOeo.png" alt="OpenEmu.app Inside the 'Release' Folder" width="882">
 
@@ -116,13 +111,13 @@ If you have installed or used earlier versions of OpenEmu, some things have chan
 
 ### A) Remove older core and system plugins.
 
-Navigate to your ~/Library/Application Support/OpenEmu/Cores/ folder and delete it.
+Navigate to your `~/Library/Application Support/OpenEmu/Cores/` folder and delete it.
 
-Navigate to your ~/Library/Application Support/OpenEmu/Systems/ folder and delete it (If applicable. This is old and not everyone has this folder).
+Navigate to your `~/Library/Application Support/OpenEmu/Systems/` folder and delete it (If applicable. This is old and not everyone has this folder).
 
 ### B) Remove older key bindings.
 
-Navigate to your ~/Library/Application Support/OpenEmu/Bindings/ folder and delete it.
+Navigate to your `~/Library/Application Support/OpenEmu/Bindings/` folder and delete it.
 
 ### C) Remove older preferences
 
