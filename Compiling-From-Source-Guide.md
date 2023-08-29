@@ -7,24 +7,7 @@ If you have used earlier OpenEmu versions (pre-2.0), please see [Cleaning Up Pre
 ## Command Line Install Guide (Advanced users)
 Not afraid of the command line? Follow this guide if you already have Xcode or Command Line Tools and want to clone and compile via terminal. Otherwise, please follow the [Visual Install Guide](https://github.com/OpenEmu/OpenEmu/wiki/Compiling-From-Source-Guide#visual-install-guide-easy-mode).
 
-Alternatively, you can easily install the necessary Command Line Tools by following [this guide](https://www.computersnyou.com/2025/). Xcode is still necessary for successful compilation.
-
-### SSH Keys
-Please follow [this guide](https://docs.github.com/authentication/connecting-to-github-with-ssh) to set up secure authentication with GitHub’s servers, otherwise you may receive an error similar to this one:
-```
-Cloning into 'BSNES'...
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights and the repository exists.
-fatal: clone of 'git@github.com:OpenEmu/BSNES-Core.git' into submodule path 'BSNES' failed
-```
-
-Alternatively, you can force git to use HTTPS when talking to GitHub by typing the following command into your command line:
-```
-git config --global url."https://github.com".insteadOf git://github.com
-```
-For more information on what this does, see the [git documentation](https://git-scm.com/docs/git-config#Documentation/git-config.txt-urlltbasegtinsteadOf).
+Alternatively, you can easily install the necessary Command Line Tools by typing `xcode-select --install` into your command line and clicking “Install”. Xcode is still necessary for successful compilation.
 
 ### Cloning & Compiling
 ```
